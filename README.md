@@ -19,5 +19,5 @@
 ---
 
 ## 🚀 التشغيل والبناء التلقائي
-* **بناء تلقائي سحابي (الأسهل)**: ارفع الكود على مستودع `emontal110/PenRx-` وأنشئ Tag مثل `v2.1.0` ليقوم **GitHub Actions** ببناء ونشر `PenRX-Plus-Setup-v2.1.0.exe` و `PenRX-Plus-v2.1.0.apk` تلقائياً في صفحة Releases.
+* **بناء تلقائي سحابي (الأسهل)**: ارفع الكود على مستودع `emontal303-rgb/PenRx-` وأنشئ Tag مثل `v2.1.0` ليقوم **GitHub Actions** ببناء ونشر `PenRX-Plus-Setup-v2.1.0.exe` و `PenRX-Plus-v2.1.0.apk` تلقائياً في صفحة Releases.
 * **بناء محلي على جهازك**: شغّل `bat/Build-Flutter-Windows-EXE.bat` أو `bat/Build-Flutter-Android-APK.bat`.

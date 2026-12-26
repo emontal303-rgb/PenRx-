@@ -25,7 +25,7 @@ function getGithubToken() {
 function getAuthenticatedRemoteUrl() {
   const token = getGithubToken();
   if (token) {
-    return `https://${token}@github.com/emontal110/PenRx-.git`;
+    return `https://${token}@github.com/emontal303-rgb/PenRx-.git`;
   }
   return "origin";
 }
@@ -347,5 +347,5 @@ console.log(`[*] Windows EXE:   ${exeBuilt ? path.join(releasesDir, "PenRX-Windo
 if (setupBuilt) {
   console.log(`[*] Windows Setup: ${path.join(releasesDir, `PenRX-Plus-Setup-v${activeVersion}.exe`)}`);
 }
-console.log(`[*] GitHub Repo:   https://github.com/emontal110/PenRx-`);
+console.log(`[*] GitHub Repo:   https://github.com/emontal303-rgb/PenRx-`);
 console.log("====================================================================\n");

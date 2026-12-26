@@ -115,9 +115,9 @@ if (fs.existsSync(srcVersionJsonPath)) {
 srcVer.version = newVersion;
 srcVer.versionCode = newVersionCode;
 srcVer.releaseDate = today;
-srcVer.githubRepo = "emontal110/PenRx-";
-srcVer.desktopDownloadUrl = `https://github.com/emontal110/PenRx-/releases/download/v${newVersion}/PenRX-Plus-Setup-v${newVersion}.exe`;
-srcVer.androidDownloadUrl = `https://github.com/emontal110/PenRx-/releases/download/v${newVersion}/PenRX+.apk`;
+srcVer.githubRepo = "emontal303-rgb/PenRx-";
+srcVer.desktopDownloadUrl = `https://github.com/emontal303-rgb/PenRx-/releases/download/v${newVersion}/PenRX-Plus-Setup-v${newVersion}.exe`;
+srcVer.androidDownloadUrl = `https://github.com/emontal303-rgb/PenRx-/releases/download/v${newVersion}/PenRX+.apk`;
 srcVer.releaseNotes = releaseNotes;
 fs.writeFileSync(srcVersionJsonPath, JSON.stringify(srcVer, null, 2) + "\n", "utf8");
 console.log(`✓ Updated src/config/version.json -> v${newVersion}`);

@@ -32,7 +32,7 @@ class AppConfig {
   static const String appVersion = '2.1.24';
   static const int versionCode = 46;
 
-  static const String githubRepo = 'emontal110/PenRx-';
+  static const String githubRepo = 'emontal303-rgb/PenRx-';
   static const String cloudBaseUrl = 'https://pen-rx.vercel.app';
   static const String supabaseUrl = 'https://zehmazkjbzhswigwkxgr.supabase.co';
   static const String officialTransferNumber = '01094085228';
