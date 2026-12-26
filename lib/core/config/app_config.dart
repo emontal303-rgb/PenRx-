@@ -29,8 +29,8 @@ class SubscriptionPlanSpec {
 class AppConfig {
   static const String appName = 'PenRX+\u200E';
   static const String appId = 'com.penrxplus.app';
-  static const String appVersion = '2.1.24';
-  static const int versionCode = 46;
+  static const String appVersion = '2.1.25';
+  static const int versionCode = 47;
 
   static const String githubRepo = 'emontal303-rgb/PenRx-';
   static const String cloudBaseUrl = 'https://pen-rx.vercel.app';
